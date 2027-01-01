@@ -1,0 +1,4 @@
+git switch -c milestone-1
+unzip -o mayo-browser-m1.zip && rm mayo-browser-m1.zip
+git add -A && git commit -m "Add Milestone 1"
+git push -u origin milestone-1
